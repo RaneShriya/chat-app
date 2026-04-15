@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #ff6b6b,
+    #feca57,
+    #48dbfb,
+    #1dd1a1,
+    #c56cf0,
+    #ff9ff3
+  );
+  background-attachment: fixed;
+  background-size: cover;
+  color: #08060d;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Repeating "Shriya" watermark across the whole page */
+body::before {
+  content: "Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya Shriya ";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.35);
+  word-spacing: 14px;
+  line-height: 1.6;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Make the card panels readable on top of the colorful background */
+#root > div {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  margin-top: 0;
+}
